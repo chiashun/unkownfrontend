@@ -1,0 +1,11 @@
+{
+  "Login": {
+    "title": "Sign In",
+    "email": "Email",
+    "password": "Password",
+    "signIn": "Sign In",
+    "loading": "Loading...",
+    "orContinueWith": "or continue with",
+    "backToHome": "Back to Home"
+  }
+}
